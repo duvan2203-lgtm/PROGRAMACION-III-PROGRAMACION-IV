@@ -15,7 +15,7 @@ productos = [
     {"id": 6, "nombre": "Marcadores", "marca": "Sharpie",        "cantidad": 35,  "precio": 4.50, },
     {"id": 7, "nombre": "Tijeras",    "marca": "Maped",          "cantidad": 25,  "precio": 2.80, },
     {"id": 8, "nombre": "Pegante",    "marca": "UHU",            "cantidad": 45,  "precio": 1.70, },
-    {"id": 9, "nombre": "cinta",      "marca": "Pelikan",        "cantidad": 15,  "precio": 1.90, },
+    {"id": 9, "nombre": "Cinta",      "marca": "3M",             "cantidad": 15,  "precio": 1.90, },
 ]
 siguiente_id = 9
 
